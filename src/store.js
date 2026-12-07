@@ -32,6 +32,7 @@ import event2026Aprile12 from "./assets/img/events/posters/2026/Aprile/12-04-26.
 import event2026Maggio29 from "./assets/img/events/posters/2026/Maggio/29-05-26.webp";
 import event2026Maggio30 from "./assets/img/events/posters/2026/Maggio/30-05-26.webp";
 import event2026GiuLug from "./assets/img/events/posters/2026/Giugno-Luglio/june-july.webp";
+import event2026Christmas from "./assets/img/events/posters/2026/Dicembre/christmas.webp";
 
 // Importing the flow chart images
 import italianFlowChart from "./assets/img/sos-animal/flow-chart.webp";
@@ -912,6 +913,47 @@ export const store = reactive({
       description: computed(() => {
         const { t } = useI18n();
         return t("events.13.description");
+      }),
+
+      // Empty array for events with no speakers
+      speakers: computed(() => []),
+    },
+
+    // Christmas 2026
+    {
+      title: computed(() => {
+        const { t } = useI18n();
+        return t("events.14.title");
+      }),
+      date: computed(() => {
+        const { t } = useI18n();
+        return t("events.14.date");
+      }),
+      alt: computed(() => {
+        const { t } = useI18n();
+        return t("events.14.alt");
+      }),
+      location: computed(() => {
+        const { t } = useI18n();
+        return t("events.14.location");
+      }),
+      price: computed(() => {
+        const { t } = useI18n();
+        return t("events.14.price");
+      }),
+      calendar: computed(() => {
+        const { t } = useI18n();
+        return t("events.14.calendar");
+      }),
+      ticket: computed(() => {
+        const { t } = useI18n();
+        return t("events.14.ticket");
+      }),
+      year: "2026",
+      poster: event2026Christmas,
+      description: computed(() => {
+        const { t } = useI18n();
+        return t("events.14.description");
       }),
 
       // Empty array for events with no speakers

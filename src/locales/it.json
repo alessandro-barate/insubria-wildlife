@@ -344,7 +344,7 @@
     "9": {
       "title": "Wild Xmas Cards",
       "date": "Sabato 13 Dicembre",
-      "alt": "Immagine della locandina dell'evento BioTalks",
+      "alt": "Immagine della locandina dell'evento Wild Xmas Cards",
       "location": "<a href='https://maps.app.goo.gl/T4dJuvznpggDrdAg9' class='site-link' target='_blank'>Via Como, 21, 21100 Varese (VA)</a>",
       "price": "Gratis",
       "calendar": "13 Dicembre, alle 15:00",
@@ -390,6 +390,16 @@
       "calendar": "18 Giugno, 25 Giugno, 2 Luglio e 9 Luglio alle 19:00",
       "ticket": "Nessuna prenotazione, ingresso libero",
       "description": "<strong>Tornano i BioTalks</strong>, in collaborazione con Legambiente Lombardia: un ciclo di <strong>4 incontri dedicati alla biodiversità, alla coesistenza tra specie e alla relazione tra ambiente ed esseri viventi</strong>.<br><br>Quest'anno saremo ospiti di <strong>Cascina Nascosta</strong>, in Parco Sempione a Milano.<br><br><strong>Giunti alla loro seconda edizione</strong>, i BioTalks ci guideranno alla scoperta degli animali selvatici che condividono con noi il territorio, approfondendo temi legati alla sostenibilità, alla tutela degli ecosistemi e alla consapevolezza ambientale.<br><br>Quattro appuntamenti serali, sempre alle ore 19, con <strong>otto speaker provenienti da realtà e ambiti diversi</strong>, per ascoltare esperienze, approfondire conoscenze e creare occasioni di dialogo con il pubblico.<br>Ecco il programma completo:<br><br><strong>18/06</strong> - <em>&ldquo;Cambiamento climatico e presenza umana: le sfide della fauna&rdquo;</em> con<br><br><ul><li class='list-speaker'><strong>Giulia Masoero</strong> dell'Istituto Ornitologico Svizzero</li><li class='list-speaker'><strong>Marcello Franchini</strong> dell'Università degli Studi di Udine</li></ul><br><strong>25/06</strong> - <em>&ldquo;I nuovi media: divulgazione e utilizzo consapevole&rdquo;</em> con<br><br><ul><li class='list-speaker'><strong>Catia Baldassarri</strong> di Talking Nat</li><li class='list-speaker'><strong>Alessia Uboldi</strong> di Insubria WildLife</li></ul><br><strong>02/07</strong> - <em>&ldquo;Il mondo acquatico: tra salvaguardia e ricerca&rdquo;</em> con<br><br><ul><li class='list-speaker'><strong>Cristiana De Leonardis</strong> di Jonian Dolphin Conservation</li><li class='list-speaker'><strong>Lorenzo Baio</strong> di Legambiente Lombardia</li></ul><br><strong>09/07</strong> - <em>&ldquo;Coesistenza e grandi ritorni: storie di lupi, castori ed esseri umani&rdquo;</em> con<br><br><ul><li class='list-speaker'><strong>Annafrancesca Corradini</strong> dell'Università degli Studi di Milano</li><li class='list-speaker'><strong>Andrea Mosini</strong> di Cooperativa Valgrande</li></ul><br><br>L'ingresso è libero, vi aspettiamo numerosi!"
+    },
+    "14": {
+      "title": "Mercatino di Natale",
+      "date": "Domenica 13 Dicembre",
+      "alt": "Immagine della locandina dell'evento Mercatino di Natale 2026",
+      "location": "<a href='https://maps.app.goo.gl/PtyV3c28cNUpUBGg6' class='site-link' target='_blank'>Piazza Giovanni Albinola, 21059 Viggiù (VA)</a>",
+      "price": "Gratis",
+      "calendar": "13 Dicembre, tutto il giorno",
+      "ticket": "Nessuna prenotazione, ingresso libero",
+      "description": "Anche quest’anno saremo ai <strong>Mercatini di Natale di Viggiù!</strong>.<br><br>Domenica 13 dicembre ci troverete per <strong>tutta la giornata</strong> nel centro di Viggiù, con tantissimi <strong>nuovi gadget e articoli realizzati a mano da noi</strong>.<br>Un’occasione per <strong>conoscerci, scoprire il nostro progetto e scegliere un regalo di Natale</strong> che contribuisca alla tutela della fauna selvatica del nostro territorio.<br><br>Vi aspettiamo al nostro banchetto!"
     }
   },
   "sosAnimals": {
